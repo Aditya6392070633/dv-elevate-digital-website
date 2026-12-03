@@ -1,0 +1,84 @@
+.project-team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+  gap: clamp(1rem, 2vw, 1.75rem);
+  margin-top: 2rem;
+}
+
+.project-team-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: clamp(1.15rem, 2.5vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--canvas);
+  color: var(--ink);
+  overflow-wrap: break-word;
+}
+
+.project-team-person {
+  display: grid;
+  grid-template-columns: clamp(5rem, 10vw, 8rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.9rem, 2vw, 1.6rem);
+}
+
+.project-team-person img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.45rem;
+}
+
+.project-team-person h3 {
+  font-size: clamp(1.35rem, 2.1vw, 2rem);
+  font-weight: 650;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.project-team-person p {
+  margin-top: 0.55rem;
+  color: var(--teal);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.project-team-bio,
+.project-team-work dd {
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.project-team-bio {
+  margin: 1.15rem 0 1rem;
+}
+
+.project-team-work {
+  margin-top: auto;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--line);
+}
+
+.project-team-work dt {
+  margin-bottom: 0.2rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.project-team-link {
+  align-self: flex-start;
+  margin-top: 0.9rem;
+  padding-block: 0.25rem;
+  color: var(--teal);
+  font-size: 0.9375rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.project-team-link:hover {
+  color: var(--ink);
+}
