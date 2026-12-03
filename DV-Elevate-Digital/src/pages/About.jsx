@@ -50,6 +50,7 @@ const projectTeam = [
   {
     portrait: "technical-director-portrait",
     original: "head-of-technical",
+    name: "Sudhir Panday",
     role: "Technical Director",
     focus: "Architecture & technology strategy",
     responsibilities:
@@ -61,6 +62,7 @@ const projectTeam = [
   {
     portrait: "full-stack-developer-portrait",
     original: "senior-developer",
+    name: "Vinay Vishwakarma",
     role: "Senior Full-Stack Developer",
     focus: "Web applications & integrations",
     responsibilities:
@@ -71,6 +73,7 @@ const projectTeam = [
   },
   {
     portrait: "product-design-lead-portrait",
+    name: "Ayushi Jaiswal",
     role: "Product Design Lead",
     focus: "User experience & interface design",
     responsibilities:
@@ -81,6 +84,7 @@ const projectTeam = [
   },
   {
     portrait: "seo-content-strategist-portrait",
+    name: "Sweta Dubey",
     role: "SEO & Content Strategist",
     focus: "Search visibility & editorial planning",
     responsibilities:
@@ -349,7 +353,7 @@ export default function About() {
             <div className="rounded-3xl overflow-hidden shadow-glow border border-ink-800/[0.06] bg-white">
               <SiteImage
                 src="/images/team/managing-director.webp"
-                alt="Managing Director of DV Elevate Digital receiving the Business Excellence Award 2025"
+                alt="Manish Kumar, Managing Director of DV Elevate Digital, receiving the Business Excellence Award 2025"
                 className="w-full h-auto object-contain"
               />
             </div>
@@ -361,8 +365,11 @@ export default function About() {
               <span className="eyebrow">Managing Director</span>
 
               <h3 className="font-display font-bold text-2xl sm:text-3xl mt-4">
-                Leading DV Elevate Digital with technology and business vision.
+                Manish Kumar
               </h3>
+              <p className="font-display font-semibold text-lg mt-2">
+                Leading DV Elevate Digital with technology and business vision.
+              </p>
 
               <p className="text-slate leading-relaxed mt-5">
                 The Managing Director of DV Elevate Digital combines technical
@@ -420,13 +427,16 @@ export default function About() {
                   <SiteImage
                     src={`/images/team/${member.original || member.portrait}.webp`}
                     srcSet={member.original ? `/images/team/${member.portrait}.webp 1x` : undefined}
-                    alt={`Portrait of the ${member.role}`}
+                    alt={`Portrait of ${member.name}`}
                     width={360}
                     height={450}
                   />
                   <div>
-                    <h3>{member.role}</h3>
-                    <p>{member.focus}</p>
+                    <h3>{member.name}</h3>
+                    <p>
+                      <strong className="block">{member.role}</strong>
+                      {member.focus}
+                    </p>
                   </div>
                 </header>
                 <p className="project-team-bio">{member.responsibilities}</p>
